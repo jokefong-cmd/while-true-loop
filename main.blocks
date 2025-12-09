@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="yhMJYIUT+D;bO*I7hqQs" x="0" y="0"><statement name="HANDLER"><block type="device_while" id="l4`oEORf,F6|EtglWp5S"><value name="COND"><shadow type="logic_boolean" id="b]q[N0o{3kdyQ_-owfpb"><field name="BOOL">TRUE</field></shadow></value><statement name="DO"><block type="basic_show_icon" id="z|0g}U?S6_^Kt40j]]_z"><field name="i">IconNames.Confused</field></block></statement><next><block type="device_show_leds" id="P{c$9i50YT;R]6xC=fv{"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></next></block></statement></block><block type="device_forever" id="GrzD471~Jg%V$}{6pojo" x="279" y="0"><statement name="HANDLER"><block type="device_while" id="JR~64o5RjG,pj|Y5Yo:N"><value name="COND"><shadow type="logic_boolean" id="V8lf3mB:8(a/aO38UAx6"><field name="BOOL">FALSE</field></shadow></value><statement name="DO"><block type="basic_show_icon" id="HD}7;nw.:x,nAP+HqQ^D"><field name="i">IconNames.Happy</field></block></statement><next><block type="device_show_leds" id="iw_%bzBQT,#DkOYlr,wp"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . # . 
+        . . . # . 
+        . . . . #
+        `</field></block></next></block></statement></block></xml>
